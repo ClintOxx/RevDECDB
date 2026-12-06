@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "indexer_version": "2.5.0",
- "updated_at": "2026-12-06T23:33:52.931271+00:00",
+ "updated_at": "2026-12-06T23:55:20.618999+00:00",
  "mods": {
   "ZeroTrace": {
    "identity": {
@@ -1926,9 +1926,20 @@
     "b1_scripts": 5,
     "b2_scripts": 5,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 20,
     "override_ops": 0,
     "append_ops": 226,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "226 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -3474,9 +3485,20 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 1,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 23,
     "override_ops": 0,
     "append_ops": 325,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "325 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -3645,9 +3667,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -4236,9 +4264,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 32,
     "append_ops": 16,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -4377,9 +4411,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "BiggerHouseholds_F2A97A14": {
@@ -4453,9 +4493,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_Household"
     ]
@@ -4534,9 +4580,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_BodyShapeCustomize"
     ]
@@ -5175,9 +5227,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 30,
     "append_ops": 24,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "EasierMoodBabies_3495E2AB": {
@@ -5552,9 +5610,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 34,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -5762,9 +5826,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 3,
     "append_ops": 5,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -5900,9 +5973,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 3,
     "append_ops": 1,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "IncreaseRecipesBusiness_13C75795": {
@@ -5978,9 +6057,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_HouseholdBiz"
     ]
@@ -6138,9 +6223,19 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 59,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -6309,9 +6404,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 4,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -7138,9 +7239,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 93,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "93 game-data patch edits"
+    ]
    }
   },
   "MH_SuperEasySkillLeveling_581cf922": {
@@ -8532,9 +8642,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 3,
     "override_ops": 185,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "185 game-data patch edits"
+    ]
    }
   },
   "More_Vehicle_Colors_Pastel_50584A03": {
@@ -14346,9 +14465,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 20,
     "override_ops": 32,
     "append_ops": 544,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)",
+     "576 game-data patch edits"
+    ]
    }
   },
   "MoreCharacteristics_FEFE3D67": {
@@ -14427,9 +14556,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_CharacterAttribute"
     ]
@@ -14759,9 +14894,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 6,
     "append_ops": 8,
-    "insert_ops": 6
+    "insert_ops": 6,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -14877,9 +15018,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 4,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "party_size_unlocked_123F7096": {
@@ -14988,9 +15135,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 4,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "PhonePages_8WTSDW": {
@@ -15081,9 +15234,18 @@
     "b1_scripts": 2,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "Realistic_Food_EB4775D8": {
@@ -15522,9 +15684,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 37,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -15617,9 +15785,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 1,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "Toilet_Time_B537BAFD": {
@@ -15836,9 +16010,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 5,
     "append_ops": 6,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -15986,9 +16166,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 1,
     "append_ops": 3,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_Vehicle"
     ]
@@ -16214,9 +16400,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 12,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    }
   },
   "WeatherRealismMod_3054EBA0": {
@@ -18219,9 +18411,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 198,
     "append_ops": 0,
-    "insert_ops": 49
+    "insert_ops": 49,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "247 game-data patch edits"
+    ]
    }
   },
   "ZeroTraceTest_2OAAHZ": {
@@ -18321,9 +18522,18 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "ZoiWorksLanguages_C5E00923": {
@@ -18469,9 +18679,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "More_Vehicle_Colors_011F9899": {
@@ -25256,9 +25472,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 20,
     "override_ops": 32,
     "append_ops": 640,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)",
+     "672 game-data patch edits"
+    ]
    }
   },
   "RemoveCoat_2B79A7B2": {
@@ -25575,9 +25801,18 @@
     "b1_scripts": 3,
     "b2_scripts": 6,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 11,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -25883,9 +26118,18 @@
     "b1_scripts": 3,
     "b2_scripts": 5,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 11,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -26340,9 +26584,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 17,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -26546,9 +26796,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 2,
     "insert_ops": 1,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "da_types": [
      "DA_Interaction"
     ],
@@ -28399,9 +28658,19 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 12,
     "override_ops": 26,
     "append_ops": 119,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)",
+     "147 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -29403,9 +29672,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 0,
     "append_ops": 50,
-    "insert_ops": 4
+    "insert_ops": 4,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -56858,9 +57133,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 72,
     "append_ops": 3451,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "3523 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -64363,9 +64647,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 2251,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "2251 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -64681,9 +64974,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 2,
     "append_ops": 48,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -65014,9 +65313,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 2,
     "append_ops": 62,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -68057,9 +68362,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 1,
     "append_ops": 1207,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1208 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -69962,9 +70276,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 1,
     "append_ops": 506,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "507 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -70993,9 +71316,18 @@
     "b1_scripts": 1,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 0,
     "append_ops": 91,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "91 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -71462,9 +71794,20 @@
     "b1_scripts": 5,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 5,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 1,
+    "perf_score": 47,
     "override_ops": 0,
     "append_ops": 121,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "5 scripts running every frame (on_tick)",
+     "121 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -73624,9 +73967,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 807,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "807 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -73990,9 +74342,18 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 2,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 16,
     "override_ops": 0,
     "append_ops": 31,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -76201,9 +76562,20 @@
     "b1_scripts": 1,
     "b2_scripts": 26,
     "hook_count": 11,
+    "on_tick_scripts": 14,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 61,
     "override_ops": 0,
     "append_ops": 546,
     "insert_ops": 4,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "14 scripts running every frame (on_tick)",
+     "11 vanilla script hooks",
+     "550 game-data patch edits"
+    ],
     "da_types": [
      "DA_Interaction"
     ],
@@ -77221,9 +77593,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 2,
+    "perf_score": 1,
     "override_ops": 11,
     "append_ops": 58,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -81625,9 +82003,20 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 1,
+    "perf_score": 62,
     "override_ops": 20,
     "append_ops": 1420,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)",
+     "1440 game-data patch edits"
+    ],
     "da_types": [
      "DA_Vehicle"
     ],
@@ -81974,9 +82363,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 7,
-    "insert_ops": 10
+    "insert_ops": 10,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -82299,9 +82694,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 4,
     "append_ops": 32,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -82833,9 +83234,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 47,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -83391,9 +83801,18 @@
     "b1_scripts": 11,
     "b2_scripts": 8,
     "hook_count": 4,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 16,
     "override_ops": 0,
     "append_ops": 20,
     "insert_ops": 1,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "4 vanilla script hooks"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -106629,9 +107048,19 @@
     "b1_scripts": 1,
     "b2_scripts": 10,
     "hook_count": 1,
+    "on_tick_scripts": 6,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 45,
     "override_ops": 0,
     "append_ops": 2728,
     "insert_ops": 16,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "6 scripts running every frame (on_tick)",
+     "2744 game-data patch edits"
+    ],
     "da_types": [
      "DA_Interaction"
     ],
@@ -108134,9 +108563,20 @@
     "b1_scripts": 1,
     "b2_scripts": 10,
     "hook_count": 6,
+    "on_tick_scripts": 3,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 57,
     "override_ops": 0,
     "append_ops": 655,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "3 scripts running every frame (on_tick)",
+     "6 vanilla script hooks",
+     "655 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -108372,9 +108812,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 11,
     "insert_ops": 1,
+    "perf_tier": "Light",
     "da_types": [
      "DA_TemporaryMesh"
     ]
@@ -108702,9 +109148,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 19,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -109210,9 +109662,18 @@
     "b1_scripts": 3,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 4,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 32,
     "override_ops": 2,
     "append_ops": 64,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "4 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -111227,9 +111688,20 @@
     "b1_scripts": 5,
     "b2_scripts": 5,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 2,
+    "perf_score": 20,
     "override_ops": 0,
     "append_ops": 226,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "226 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -111723,9 +112195,18 @@
     "b1_scripts": 5,
     "b2_scripts": 4,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 33,
     "override_ops": 0,
     "append_ops": 50,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "3 scripts running every frame (on_tick)"
+    ],
     "da_types": [
      "DA_StaticMeshAnim",
      "DA_Vehicle"
@@ -165458,9 +165939,20 @@
     "b1_scripts": 16,
     "b2_scripts": 79,
     "hook_count": 15,
+    "on_tick_scripts": 36,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 65,
     "override_ops": 70,
     "append_ops": 16159,
     "insert_ops": 458,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "36 scripts running every frame (on_tick)",
+     "15 vanilla script hooks",
+     "16687 game-data patch edits"
+    ],
     "da_types": [
      "DA_HouseholdBiz",
      "DA_Interaction",
@@ -172099,9 +172591,21 @@
     "b1_scripts": 5,
     "b2_scripts": 11,
     "hook_count": 4,
+    "on_tick_scripts": 9,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 3,
+    "perf_score": 84,
     "override_ops": 34,
     "append_ops": 1199,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "9 scripts running every frame (on_tick)",
+     "4 vanilla script hooks",
+     "1233 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi",
      "cli"
@@ -172322,9 +172826,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 1,
     "append_ops": 7,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -172540,9 +173050,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 4,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -172605,6 +173121,25 @@
     "explicit_conflicts": [],
     "synergies": [],
     "load_order_notes": []
+   },
+   "classification": {
+    "archetype": "Other / Asset Mod",
+    "domains": [
+     "General Gameplay"
+    ],
+    "inferred_purpose": "No static footprint extracted",
+    "b1_scripts": 0,
+    "b2_scripts": 0,
+    "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
+    "override_ops": 0,
+    "append_ops": 0,
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "Allure_Collection_Cream_Vanity_ED36F03A": {
@@ -172707,9 +173242,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -172878,9 +173419,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -173029,9 +173576,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 4,
-    "insert_ops": 3
+    "insert_ops": 3,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -173187,9 +173740,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -173350,9 +173909,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -173534,9 +174099,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -173698,9 +174269,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -173845,9 +174422,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 8,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174003,9 +174586,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174209,9 +174798,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 14,
+    "perf_score": 1,
     "override_ops": 0,
     "append_ops": 24,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174367,9 +174962,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174532,9 +175133,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174697,9 +175304,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174856,9 +175469,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -174998,9 +175617,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -175141,9 +175766,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -175307,9 +175938,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 5,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -175474,9 +176111,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -175624,9 +176267,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 5,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -175742,9 +176391,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -175906,9 +176561,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 4,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176055,9 +176716,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 6,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176200,9 +176867,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176319,9 +176992,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176435,9 +177114,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176553,9 +177238,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176734,9 +177425,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 6,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 3
+    "insert_ops": 3,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -176892,9 +177589,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177011,9 +177714,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177182,9 +177891,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 4,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177350,9 +178065,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177575,9 +178296,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177694,9 +178421,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 2,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177835,9 +178568,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 4,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -177966,9 +178705,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 8,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -178122,9 +178867,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -178280,9 +179031,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -178444,9 +179201,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -178602,9 +179365,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -178717,9 +179486,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -178850,9 +179625,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 18,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179008,9 +179789,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179126,9 +179913,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179310,9 +180103,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 9,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179505,9 +180304,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 8,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 11,
-    "insert_ops": 7
+    "insert_ops": 7,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179653,9 +180458,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 16,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179824,9 +180635,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 8,
-    "insert_ops": 4
+    "insert_ops": 4,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -179988,9 +180805,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -180190,9 +181013,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 6,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 18,
-    "insert_ops": 9
+    "insert_ops": 9,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -180364,9 +181193,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 6,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -180659,9 +181494,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 9,
+    "perf_score": 1,
     "override_ops": 3,
     "append_ops": 43,
-    "insert_ops": 10
+    "insert_ops": 10,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -180870,9 +181711,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 26,
-    "insert_ops": 4
+    "insert_ops": 4,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -181044,9 +181891,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 3
+    "insert_ops": 3,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -181255,9 +182108,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 6,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 11,
-    "insert_ops": 10
+    "insert_ops": 10,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -181458,9 +182317,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 16,
-    "insert_ops": 5
+    "insert_ops": 5,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -181608,9 +182473,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -181762,9 +182633,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 20,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -181941,9 +182818,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 12,
-    "insert_ops": 8
+    "insert_ops": 8,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -182096,9 +182979,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -182292,9 +183181,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 15,
-    "insert_ops": 10
+    "insert_ops": 10,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -182485,9 +183380,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_StaticMeshAnim",
      "DA_Vehicle"
@@ -182648,9 +183549,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 8,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 4,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -182806,9 +183713,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183048,9 +183961,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 0,
     "append_ops": 38,
-    "insert_ops": 24
+    "insert_ops": 24,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183206,9 +184125,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183342,9 +184267,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183477,9 +184408,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183643,9 +184580,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183788,9 +184731,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -183903,9 +184852,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184021,9 +184976,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184135,9 +185096,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184309,9 +185276,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184505,9 +185478,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 4,
     "append_ops": 4,
-    "insert_ops": 4
+    "insert_ops": 4,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184627,9 +185606,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 2,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 8,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184792,9 +185777,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 19,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -184929,9 +185920,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 10,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185047,9 +186044,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185167,9 +186170,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185285,9 +186294,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185403,9 +186418,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185521,9 +186542,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185638,9 +186665,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185808,9 +186841,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 2,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -185966,9 +187005,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -186139,9 +187184,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 6,
-    "insert_ops": 4
+    "insert_ops": 4,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -186292,9 +187343,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 6,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -186450,9 +187507,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -186623,9 +187686,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -186782,9 +187851,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 3,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -186946,9 +188021,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 8,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 8,
-    "insert_ops": 2
+    "insert_ops": 2,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -187067,9 +188148,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -187406,9 +188493,19 @@
     "b1_scripts": 3,
     "b2_scripts": 15,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 52,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -188042,9 +189139,19 @@
     "b1_scripts": 15,
     "b2_scripts": 28,
     "hook_count": 0,
+    "on_tick_scripts": 4,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 54,
     "override_ops": 2,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "4 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -188442,9 +189549,20 @@
     "b1_scripts": 2,
     "b2_scripts": 11,
     "hook_count": 14,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 62,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "3 scripts running every frame (on_tick)",
+     "14 vanilla script hooks"
+    ],
     "api_namespaces": [
      "inzoi",
      "cli"
@@ -189084,9 +190202,19 @@
     "b1_scripts": 7,
     "b2_scripts": 36,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 47,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -194132,9 +195260,19 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 30,
     "override_ops": 29,
     "append_ops": 458,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)",
+     "487 game-data patch edits"
+    ]
    }
   },
   "Auto_Edit_All_Site_A0E8C747": {
@@ -194213,9 +195351,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "AutoLighting_726997FA": {
@@ -194667,9 +195814,18 @@
     "b1_scripts": 2,
     "b2_scripts": 4,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 21,
     "override_ops": 5,
     "append_ops": 18,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ]
    }
   },
   "AutoRoomLights_MJLCZ7": {
@@ -194812,9 +195968,19 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -194906,9 +196072,15 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 1,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 3,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "BetterBreakup_33841DF5": {
@@ -197225,9 +198397,19 @@
     "b1_scripts": 1,
     "b2_scripts": 9,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 22,
     "override_ops": 113,
     "append_ops": 409,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)",
+     "522 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -197323,9 +198505,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "BikeRack_3AFC29C8": {
@@ -199205,9 +200396,20 @@
     "b1_scripts": 4,
     "b2_scripts": 4,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 4,
+    "perf_score": 39,
     "override_ops": 9,
     "append_ops": 145,
     "insert_ops": 4,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)",
+     "158 game-data patch edits"
+    ],
     "da_types": [
      "DA_Vehicle"
     ],
@@ -199595,9 +200797,19 @@
     "b1_scripts": 23,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 53,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -200460,9 +201672,20 @@
     "b1_scripts": 3,
     "b2_scripts": 6,
     "hook_count": 0,
+    "on_tick_scripts": 4,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 48,
     "override_ops": 21,
     "append_ops": 119,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "4 scripts running every frame (on_tick)",
+     "140 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -200695,9 +201918,20 @@
     "b1_scripts": 3,
     "b2_scripts": 0,
     "hook_count": 3,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 23,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "3 vanilla script hooks"
+    ],
     "da_types": [
      "DA_GizmoRule"
     ]
@@ -200833,9 +202067,19 @@
     "b1_scripts": 3,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 58,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "3 scripts running every frame (on_tick)"
+    ]
    }
   },
   "CINEMATIC_VEIL_FILTER_18BA1926": {
@@ -200898,9 +202142,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "CallToMeal_7B077CF1": {
@@ -201251,9 +202501,18 @@
     "b1_scripts": 4,
     "b2_scripts": 7,
     "hook_count": 2,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 18,
     "override_ops": 2,
     "append_ops": 14,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -203915,9 +205174,20 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 22,
     "override_ops": 0,
     "append_ops": 421,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "421 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -204177,9 +205447,19 @@
     "b1_scripts": 2,
     "b2_scripts": 9,
     "hook_count": 1,
+    "on_tick_scripts": 4,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 39,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "4 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -207276,9 +208556,20 @@
     "b1_scripts": 8,
     "b2_scripts": 29,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 61,
     "override_ops": 241,
     "append_ops": 199,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "3 scripts running every frame (on_tick)",
+     "440 game-data patch edits"
+    ],
     "da_types": [
      "DA_Life"
     ],
@@ -207374,9 +208665,18 @@
     "b1_scripts": 1,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "ClosetPicks_8BC00795": {
@@ -207539,9 +208839,19 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 45,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "3 scripts running every frame (on_tick)"
+    ]
    }
   },
   "ClothingRandomizer_90CCD5A1": {
@@ -208633,9 +209943,19 @@
     "b1_scripts": 12,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 38,
     "override_ops": 0,
     "append_ops": 32,
-    "insert_ops": 220
+    "insert_ops": 220,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "3 scripts running every frame (on_tick)",
+     "252 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -209171,9 +210491,20 @@
     "b1_scripts": 1,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 18,
     "override_ops": 0,
     "append_ops": 232,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "232 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -209270,9 +210601,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "CyberpunkStyleEdgerunnerJacket_BC430D28": {
@@ -209368,9 +210708,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 1,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 2,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -210037,9 +211383,20 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 54,
     "override_ops": 0,
     "append_ops": 250,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)",
+     "250 game-data patch edits"
+    ],
     "api_namespaces": [
      "cli",
      "inzoi"
@@ -210146,9 +211503,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "DefaultCAZApplyPresetSettings_RELEASE_52DEF7AB": {
@@ -210347,9 +211713,19 @@
     "b1_scripts": 9,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 6,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 60,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "6 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -210668,9 +212044,19 @@
     "b1_scripts": 3,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 5,
+    "always_on_views": 5,
+    "shader_count": 0,
+    "perf_score": 60,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "5 always-on UI overlays",
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "DiseasePack_V1_603DB4B5": {
@@ -211922,9 +213308,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 9,
     "override_ops": 28,
     "append_ops": 470,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "498 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -212167,9 +213562,18 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 20,
     "override_ops": 0,
     "append_ops": 7,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ],
     "da_types": [
      "DA_StaticMeshAnim",
      "DA_Vehicle"
@@ -212640,9 +214044,20 @@
     "b1_scripts": 5,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 5,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 1,
+    "perf_score": 47,
     "override_ops": 0,
     "append_ops": 121,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "5 scripts running every frame (on_tick)",
+     "121 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -213687,9 +215102,21 @@
     "b1_scripts": 6,
     "b2_scripts": 35,
     "hook_count": 3,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 69,
     "override_ops": 0,
     "append_ops": 149,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)",
+     "3 vanilla script hooks",
+     "149 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -216282,9 +217709,21 @@
     "b1_scripts": 4,
     "b2_scripts": 36,
     "hook_count": 3,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 59,
     "override_ops": 180,
     "append_ops": 169,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)",
+     "3 vanilla script hooks",
+     "349 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -216479,9 +217918,19 @@
     "b1_scripts": 1,
     "b2_scripts": 6,
     "hook_count": 1,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 18,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -217441,9 +218890,19 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 16,
     "append_ops": 42,
-    "insert_ops": 1
+    "insert_ops": 1,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ]
    },
    "probe_rows": [
     {
@@ -217967,9 +219426,18 @@
     "b1_scripts": 2,
     "b2_scripts": 9,
     "hook_count": 2,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 29,
     "override_ops": 0,
     "append_ops": 50,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -220882,9 +222350,20 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 21,
     "override_ops": 0,
     "append_ops": 359,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "359 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -221081,9 +222560,19 @@
     "b1_scripts": 2,
     "b2_scripts": 6,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 46,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -221149,9 +222638,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "GalleryShopMod_1197DCF7": {
@@ -228441,9 +229936,20 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 1,
+    "perf_score": 45,
     "override_ops": 596,
     "append_ops": 1923,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)",
+     "2519 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -228681,9 +230187,19 @@
     "b1_scripts": 3,
     "b2_scripts": 8,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 36,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -229145,9 +230661,20 @@
     "b1_scripts": 7,
     "b2_scripts": 11,
     "hook_count": 14,
+    "on_tick_scripts": 4,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 77,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "4 scripts running every frame (on_tick)",
+     "14 vanilla script hooks"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -229233,9 +230760,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_FX"
     ]
@@ -229375,9 +230908,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -229459,9 +231002,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "HighSchoolLife_8F44FFD1": {
@@ -233841,9 +235393,20 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 22,
     "override_ops": 0,
     "append_ops": 434,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)",
+     "434 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -234458,9 +236021,19 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 11,
     "override_ops": 0,
     "append_ops": 96,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)",
+     "96 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -234597,9 +236170,18 @@
     "b1_scripts": 0,
     "b2_scripts": 2,
     "hook_count": 3,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 9,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "3 vanilla script hooks"
+    ]
    }
   },
   "HomeServicesPlus_FD6A7AB0": {
@@ -235006,9 +236588,19 @@
     "b1_scripts": 3,
     "b2_scripts": 19,
     "hook_count": 1,
+    "on_tick_scripts": 1,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 46,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi",
      "cli"
@@ -235089,9 +236681,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "da_types": [
      "DA_Freelance"
     ]
@@ -235206,9 +236804,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -235374,9 +236981,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 40,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    },
    "probe_rows": [
     {
@@ -235844,9 +237460,19 @@
     "b1_scripts": 1,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 15,
     "override_ops": 0,
     "append_ops": 50,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ]
    },
    "probe_rows": [
     {
@@ -235940,9 +237566,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "Lights_Manager_9907AD3C": {
@@ -236823,9 +238458,20 @@
     "b1_scripts": 31,
     "b2_scripts": 22,
     "hook_count": 4,
+    "on_tick_scripts": 3,
+    "ui_views": 3,
+    "always_on_views": 3,
+    "shader_count": 0,
+    "perf_score": 94,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "3 always-on UI overlays",
+     "3 scripts running every frame (on_tick)",
+     "4 vanilla script hooks"
+    ],
     "api_namespaces": [
      "inzoi",
      "ui"
@@ -236912,9 +238558,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "LoveAndConsequencesTranslations_4A7582F6": {
@@ -237024,9 +238679,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "MILKY_VEIL_FILTER_ABD8141D": {
@@ -237089,9 +238750,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "Majordomo_Data_031DBC17": {
@@ -237959,9 +239626,20 @@
     "b1_scripts": 2,
     "b2_scripts": 5,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 42,
     "override_ops": 0,
     "append_ops": 397,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "3 scripts running every frame (on_tick)",
+     "397 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi",
      "cli"
@@ -238133,9 +239811,19 @@
     "b1_scripts": 3,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 15,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -238614,9 +240302,19 @@
     "b1_scripts": 24,
     "b2_scripts": 5,
     "hook_count": 1,
+    "on_tick_scripts": 3,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 68,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -239112,9 +240810,20 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 28,
     "override_ops": 0,
     "append_ops": 210,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)",
+     "210 game-data patch edits"
+    ],
     "api_namespaces": [
      "cli"
     ]
@@ -239262,9 +240971,19 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -239346,9 +241065,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "More_Object_Colors_43C17652": {
@@ -239713,9 +241441,18 @@
     "b1_scripts": 5,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 5,
+    "perf_score": 32,
     "override_ops": 5,
     "append_ops": 22,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -239935,9 +241672,19 @@
     "b1_scripts": 1,
     "b2_scripts": 7,
     "hook_count": 2,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 42,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -240194,9 +241941,19 @@
     "b1_scripts": 5,
     "b2_scripts": 7,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 37,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -240339,9 +242096,15 @@
     "b1_scripts": 6,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 1,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "api_namespaces": [
      "inzoi",
      "ui"
@@ -240492,9 +242255,19 @@
     "b1_scripts": 1,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 2,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -240629,9 +242402,19 @@
     "b1_scripts": 4,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "OSZ_LayeredAccessories_C2631BF0": {
@@ -240743,9 +242526,19 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 24,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -240905,9 +242698,19 @@
     "b1_scripts": 1,
     "b2_scripts": 4,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 15,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "cli",
      "inzoi"
@@ -241051,9 +242854,19 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 35,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -241220,9 +243033,19 @@
     "b1_scripts": 1,
     "b2_scripts": 5,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 15,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "cli",
      "inzoi"
@@ -241475,9 +243298,19 @@
     "b1_scripts": 1,
     "b2_scripts": 12,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 17,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "cli",
      "inzoi"
@@ -242005,9 +243838,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 4,
+    "perf_score": 12,
     "override_ops": 0,
     "append_ops": 117,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)",
+     "117 game-data patch edits"
+    ],
     "da_types": [
      "DA_StaticMeshAnim",
      "DA_Vehicle"
@@ -242386,9 +244229,18 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 10,
     "override_ops": 0,
     "append_ops": 41,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ]
    },
    "probe_rows": [
     {
@@ -243405,9 +245257,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 2,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 3,
+    "perf_score": 10,
     "override_ops": 3,
     "append_ops": 224,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "227 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -244200,9 +246061,19 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 2,
+    "perf_score": 11,
     "override_ops": 0,
     "append_ops": 315,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "315 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -244509,9 +246380,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 2,
+    "perf_score": 24,
     "override_ops": 1,
     "append_ops": 11,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "da_types": [
      "DA_Life"
     ],
@@ -244756,9 +246637,19 @@
     "b1_scripts": 12,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 27,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi",
      "cli"
@@ -244890,9 +246781,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 2,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ],
     "da_types": [
      "DA_Vehicle"
     ]
@@ -245550,9 +247450,20 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 27,
     "override_ops": 0,
     "append_ops": 134,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "2 scripts running every frame (on_tick)",
+     "134 game-data patch edits"
+    ]
    },
    "probe_rows": [
     {
@@ -245649,9 +247560,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 1,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "Quinns_Alien_Bureau_Interface_7E46A1B9": {
@@ -245743,9 +247660,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "Quinns_Real_Cat_Editor_8B71E4C2": {
@@ -245923,9 +247849,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 11,
+    "always_on_views": 11,
+    "shader_count": 0,
+    "perf_score": 50,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "11 always-on UI overlays"
+    ]
    }
   },
   "Quinn_Mute_TV_5E12A974": {
@@ -246660,9 +248595,18 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 1,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 15,
     "override_ops": 0,
     "append_ops": 54,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -246833,9 +248777,18 @@
     "b1_scripts": 6,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 31,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -247161,9 +249114,19 @@
     "b1_scripts": 17,
     "b2_scripts": 0,
     "hook_count": 1,
+    "on_tick_scripts": 1,
+    "ui_views": 3,
+    "always_on_views": 3,
+    "shader_count": 0,
+    "perf_score": 59,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "3 always-on UI overlays",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -255609,9 +257572,20 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 34,
     "override_ops": 0,
     "append_ops": 924,
     "insert_ops": 4113,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)",
+     "5037 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -255764,9 +257738,19 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 37,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ]
    }
   },
   "CoatsOff": {
@@ -255907,9 +257891,19 @@
     "b1_scripts": 1,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 49,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)"
+    ]
    }
   },
   "RoutineX_57CF8B6A": {
@@ -256027,9 +258021,19 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 24,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -256095,9 +258099,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "SetTheMoodNeedsTuning_79F0C73D": {
@@ -256305,9 +258315,18 @@
     "b1_scripts": 2,
     "b2_scripts": 3,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 24,
     "override_ops": 4,
     "append_ops": 1,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -256470,9 +258489,19 @@
     "b1_scripts": 2,
     "b2_scripts": 4,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "2 scripts running every frame (on_tick)"
+    ]
    }
   },
   "Skill_Decay_SYSN_9617FEB5": {
@@ -256582,9 +258611,19 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 34,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ]
    }
   },
   "Special_ANMZNTRL_PosePlayer_6B4F7078": {
@@ -256664,9 +258703,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "TEAL_FILTER_05EA53FF": {
@@ -256729,9 +258777,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "TFB_HouseholdBar_BC9C0138": {
@@ -256840,9 +258894,18 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "TFB_SkillReplacer_51056D75": {
@@ -256921,9 +258984,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "Take_A_Breather_43A1D647": {
@@ -257057,9 +259129,19 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 45,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -258106,9 +260188,20 @@
     "b1_scripts": 5,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 6,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 51,
     "override_ops": 0,
     "append_ops": 291,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "6 scripts running every frame (on_tick)",
+     "291 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -258787,9 +260880,19 @@
     "b1_scripts": 2,
     "b2_scripts": 5,
     "hook_count": 5,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 37,
     "override_ops": 0,
     "append_ops": 59,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)",
+     "5 vanilla script hooks"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -259235,9 +261338,19 @@
     "b1_scripts": 16,
     "b2_scripts": 12,
     "hook_count": 0,
+    "on_tick_scripts": 4,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 51,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "4 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "ui",
      "inzoi"
@@ -259422,9 +261535,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 11,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -259736,9 +261855,18 @@
     "b1_scripts": 1,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 12,
     "override_ops": 0,
     "append_ops": 64,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "cli"
     ]
@@ -259891,9 +262019,19 @@
     "b1_scripts": 3,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 38,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "1 script running every frame (on_tick)"
+    ]
    }
   },
   "Vehicle_Control_Center_BCF235A7": {
@@ -262126,9 +264264,21 @@
     "b1_scripts": 38,
     "b2_scripts": 51,
     "hook_count": 35,
+    "on_tick_scripts": 5,
+    "ui_views": 4,
+    "always_on_views": 4,
+    "shader_count": 0,
+    "perf_score": 100,
     "override_ops": 36,
     "append_ops": 54,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "4 always-on UI overlays",
+     "5 scripts running every frame (on_tick)",
+     "35 vanilla script hooks",
+     "90 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -262365,9 +264515,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 13,
     "append_ops": 15,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    },
    "probe_rows": [
     {
@@ -262772,9 +264928,19 @@
     "b1_scripts": 20,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 4,
+    "always_on_views": 4,
+    "shader_count": 0,
+    "perf_score": 85,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "4 always-on UI overlays",
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -262940,9 +265106,19 @@
     "b1_scripts": 2,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 39,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "1 script running every frame (on_tick)"
+    ],
     "da_types": [
      "DA_Vehicle"
     ],
@@ -263704,9 +265880,19 @@
     "b1_scripts": 15,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 28,
     "override_ops": 0,
     "append_ops": 200,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)",
+     "200 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -263934,9 +266120,19 @@
     "b1_scripts": 6,
     "b2_scripts": 4,
     "hook_count": 0,
+    "on_tick_scripts": 8,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 46,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "8 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -264184,9 +266380,19 @@
     "b1_scripts": 2,
     "b2_scripts": 10,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 27,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 on-demand UI panel",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -264273,9 +266479,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "ZoiCommandCenter_216C1ABC": {
@@ -264362,9 +266577,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "ZoiDashboardUI_87984436": {
@@ -264498,9 +266722,19 @@
     "b1_scripts": 1,
     "b2_scripts": 3,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 25,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -264592,9 +266826,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "ZoiFollowCamera_AB860FAF": {
@@ -264774,9 +267017,19 @@
     "b1_scripts": 8,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 3,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 46,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "3 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -264879,9 +267132,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 28,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays"
+    ]
    }
   },
   "Zoi_Possess_78C5473D": {
@@ -264968,9 +267230,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 14,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay"
+    ]
    }
   },
   "ZoiRelationsUI_4CDCB8B1": {
@@ -265168,9 +267439,19 @@
     "b1_scripts": 2,
     "b2_scripts": 4,
     "hook_count": 2,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 31,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -267121,9 +269402,20 @@
     "b1_scripts": 4,
     "b2_scripts": 9,
     "hook_count": 1,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 58,
     "override_ops": 0,
     "append_ops": 239,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)",
+     "239 game-data patch edits"
+    ],
     "api_namespaces": [
      "cli",
      "inzoi"
@@ -267279,9 +269571,18 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 20,
     "override_ops": 0,
     "append_ops": 5,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -269769,9 +272070,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 49,
     "override_ops": 0,
     "append_ops": 60,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -272059,9 +274370,19 @@
     "b1_scripts": 2,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 2,
+    "always_on_views": 2,
+    "shader_count": 0,
+    "perf_score": 48,
     "override_ops": 0,
     "append_ops": 20,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "2 always-on UI overlays",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -340484,9 +342805,21 @@
     "b1_scripts": 1,
     "b2_scripts": 2,
     "hook_count": 5,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 59,
     "override_ops": 6,
     "append_ops": 8386,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)",
+     "5 vanilla script hooks",
+     "8392 game-data patch edits"
+    ],
     "api_namespaces": [
      "inzoi",
      "cli"
@@ -340624,9 +342957,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "ZoiBinge_96B467E7": {
@@ -341136,9 +343478,19 @@
     "b1_scripts": 1,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 24,
     "override_ops": 0,
     "append_ops": 40,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "1 script running every frame (on_tick)"
+    ]
    },
    "probe_rows": [
     {
@@ -341215,9 +343567,15 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light"
    }
   },
   "household_overview_6FB3C542": {
@@ -341302,9 +343660,18 @@
     "b1_scripts": 0,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ]
    }
   },
   "Age_of_Magic_Interface_A7C321F0": {
@@ -341505,9 +343872,19 @@
     "b1_scripts": 4,
     "b2_scripts": 2,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 4,
+    "always_on_views": 4,
+    "shader_count": 0,
+    "perf_score": 71,
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Very Heavy",
+    "perf_reasons": [
+     "4 always-on UI overlays",
+     "2 scripts running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -341625,9 +344002,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 1,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 4,
     "override_ops": 0,
     "append_ops": 1,
     "insert_ops": 0,
+    "perf_tier": "Light",
+    "perf_reasons": [
+     "1 on-demand UI panel"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -342074,9 +344460,15 @@
     "b1_scripts": 1,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 0,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 0,
     "override_ops": 5,
     "append_ops": 8,
     "insert_ops": 0,
+    "perf_tier": "Light",
     "api_namespaces": [
      "inzoi"
     ]
@@ -342192,9 +344584,18 @@
     "b1_scripts": 0,
     "b2_scripts": 1,
     "hook_count": 0,
+    "on_tick_scripts": 1,
+    "ui_views": 0,
+    "always_on_views": 0,
+    "shader_count": 0,
+    "perf_score": 10,
     "override_ops": 1,
     "append_ops": 0,
     "insert_ops": 0,
+    "perf_tier": "Moderate",
+    "perf_reasons": [
+     "1 script running every frame (on_tick)"
+    ],
     "api_namespaces": [
      "inzoi"
     ]
@@ -342316,9 +344717,19 @@
     "b1_scripts": 3,
     "b2_scripts": 0,
     "hook_count": 0,
+    "on_tick_scripts": 2,
+    "ui_views": 1,
+    "always_on_views": 1,
+    "shader_count": 0,
+    "perf_score": 34,
     "override_ops": 0,
     "append_ops": 0,
-    "insert_ops": 0
+    "insert_ops": 0,
+    "perf_tier": "Heavy",
+    "perf_reasons": [
+     "1 always-on UI overlay",
+     "2 scripts running every frame (on_tick)"
+    ]
    }
   }
  },
