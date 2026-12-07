@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "indexer_version": "2.5.0",
- "updated_at": "2026-12-06T23:55:20.618999+00:00",
+ "updated_at": "2026-12-07T00:19:40.487931+00:00",
  "mods": {
   "ZeroTrace": {
    "identity": {
@@ -1934,7 +1934,7 @@
     "override_ops": 0,
     "append_ops": 226,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -3493,7 +3493,7 @@
     "override_ops": 0,
     "append_ops": 325,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -5834,7 +5834,7 @@
     "override_ops": 3,
     "append_ops": 5,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -6231,7 +6231,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "3 scripts running every frame (on_tick)"
@@ -14473,7 +14473,7 @@
     "override_ops": 32,
     "append_ops": 544,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)",
      "576 game-data patch edits"
@@ -15242,7 +15242,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ]
@@ -18530,7 +18530,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ]
@@ -25480,7 +25480,7 @@
     "override_ops": 32,
     "append_ops": 640,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)",
      "672 game-data patch edits"
@@ -25809,7 +25809,7 @@
     "override_ops": 0,
     "append_ops": 11,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ],
@@ -26126,7 +26126,7 @@
     "override_ops": 0,
     "append_ops": 11,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ],
@@ -26804,7 +26804,7 @@
     "override_ops": 0,
     "append_ops": 2,
     "insert_ops": 1,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -28666,7 +28666,7 @@
     "override_ops": 26,
     "append_ops": 119,
     "insert_ops": 2,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)",
      "147 game-data patch edits"
@@ -57141,7 +57141,7 @@
     "override_ops": 72,
     "append_ops": 3451,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "3523 game-data patch edits"
     ]
@@ -64655,7 +64655,7 @@
     "override_ops": 0,
     "append_ops": 2251,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "2251 game-data patch edits"
     ]
@@ -68370,7 +68370,7 @@
     "override_ops": 1,
     "append_ops": 1207,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1208 game-data patch edits"
     ]
@@ -70284,7 +70284,7 @@
     "override_ops": 1,
     "append_ops": 506,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "507 game-data patch edits"
     ]
@@ -71802,7 +71802,7 @@
     "override_ops": 0,
     "append_ops": 121,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "5 scripts running every frame (on_tick)",
@@ -73975,7 +73975,7 @@
     "override_ops": 0,
     "append_ops": 807,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "807 game-data patch edits"
     ]
@@ -74350,7 +74350,7 @@
     "override_ops": 0,
     "append_ops": 31,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -76570,7 +76570,7 @@
     "override_ops": 0,
     "append_ops": 546,
     "insert_ops": 4,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "14 scripts running every frame (on_tick)",
      "11 vanilla script hooks",
@@ -82011,7 +82011,7 @@
     "override_ops": 20,
     "append_ops": 1420,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)",
@@ -83242,7 +83242,7 @@
     "override_ops": 0,
     "append_ops": 47,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -83809,7 +83809,7 @@
     "override_ops": 0,
     "append_ops": 20,
     "insert_ops": 1,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "4 vanilla script hooks"
     ],
@@ -107056,7 +107056,7 @@
     "override_ops": 0,
     "append_ops": 2728,
     "insert_ops": 16,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "6 scripts running every frame (on_tick)",
      "2744 game-data patch edits"
@@ -108571,7 +108571,7 @@
     "override_ops": 0,
     "append_ops": 655,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "3 scripts running every frame (on_tick)",
      "6 vanilla script hooks",
@@ -109670,7 +109670,7 @@
     "override_ops": 2,
     "append_ops": 64,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "4 scripts running every frame (on_tick)"
     ],
@@ -111696,7 +111696,7 @@
     "override_ops": 0,
     "append_ops": 226,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -112203,7 +112203,7 @@
     "override_ops": 0,
     "append_ops": 50,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "3 scripts running every frame (on_tick)"
     ],
@@ -165947,7 +165947,7 @@
     "override_ops": 70,
     "append_ops": 16159,
     "insert_ops": 458,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "36 scripts running every frame (on_tick)",
      "15 vanilla script hooks",
@@ -188501,7 +188501,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)"
@@ -189147,7 +189147,7 @@
     "override_ops": 2,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "4 scripts running every frame (on_tick)"
@@ -189557,7 +189557,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "3 scripts running every frame (on_tick)",
@@ -190210,7 +190210,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -195268,7 +195268,7 @@
     "override_ops": 29,
     "append_ops": 458,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)",
      "487 game-data patch edits"
@@ -195359,7 +195359,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -195822,7 +195822,7 @@
     "override_ops": 5,
     "append_ops": 18,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ]
@@ -195976,7 +195976,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 on-demand UI panel",
      "2 scripts running every frame (on_tick)"
@@ -198405,7 +198405,7 @@
     "override_ops": 113,
     "append_ops": 409,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)",
      "522 game-data patch edits"
@@ -198513,7 +198513,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -200404,7 +200404,7 @@
     "override_ops": 9,
     "append_ops": 145,
     "insert_ops": 4,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)",
@@ -200805,7 +200805,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)"
@@ -201680,7 +201680,7 @@
     "override_ops": 21,
     "append_ops": 119,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "4 scripts running every frame (on_tick)",
@@ -201926,7 +201926,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -202075,7 +202075,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "3 scripts running every frame (on_tick)"
@@ -202509,7 +202509,7 @@
     "override_ops": 2,
     "append_ops": 14,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -205182,7 +205182,7 @@
     "override_ops": 0,
     "append_ops": 421,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -205455,7 +205455,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 on-demand UI panel",
      "4 scripts running every frame (on_tick)"
@@ -208564,7 +208564,7 @@
     "override_ops": 241,
     "append_ops": 199,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "3 scripts running every frame (on_tick)",
@@ -208673,7 +208673,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ]
@@ -208847,7 +208847,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "3 scripts running every frame (on_tick)"
@@ -209951,7 +209951,7 @@
     "override_ops": 0,
     "append_ops": 32,
     "insert_ops": 220,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "3 scripts running every frame (on_tick)",
      "252 game-data patch edits"
@@ -210499,7 +210499,7 @@
     "override_ops": 0,
     "append_ops": 232,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -211391,7 +211391,7 @@
     "override_ops": 0,
     "append_ops": 250,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)",
@@ -211511,7 +211511,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ]
@@ -211721,7 +211721,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "6 scripts running every frame (on_tick)"
@@ -212052,7 +212052,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "5 always-on UI overlays",
      "1 script running every frame (on_tick)"
@@ -213570,7 +213570,7 @@
     "override_ops": 0,
     "append_ops": 7,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ],
@@ -214052,7 +214052,7 @@
     "override_ops": 0,
     "append_ops": 121,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "5 scripts running every frame (on_tick)",
@@ -215110,7 +215110,7 @@
     "override_ops": 0,
     "append_ops": 149,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)",
@@ -217717,7 +217717,7 @@
     "override_ops": 180,
     "append_ops": 169,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)",
@@ -217926,7 +217926,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -218898,7 +218898,7 @@
     "override_ops": 16,
     "append_ops": 42,
     "insert_ops": 1,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -219434,7 +219434,7 @@
     "override_ops": 0,
     "append_ops": 50,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ],
@@ -222358,7 +222358,7 @@
     "override_ops": 0,
     "append_ops": 359,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -222568,7 +222568,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "3 scripts running every frame (on_tick)"
@@ -229944,7 +229944,7 @@
     "override_ops": 596,
     "append_ops": 1923,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)",
@@ -230195,7 +230195,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -230916,7 +230916,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -231010,7 +231010,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -235401,7 +235401,7 @@
     "override_ops": 0,
     "append_ops": 434,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)",
@@ -236029,7 +236029,7 @@
     "override_ops": 0,
     "append_ops": 96,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)",
      "96 game-data patch edits"
@@ -236596,7 +236596,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays",
      "1 script running every frame (on_tick)"
@@ -236812,7 +236812,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ],
@@ -237468,7 +237468,7 @@
     "override_ops": 0,
     "append_ops": 50,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -239634,7 +239634,7 @@
     "override_ops": 0,
     "append_ops": 397,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 on-demand UI panel",
      "3 scripts running every frame (on_tick)",
@@ -239819,7 +239819,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -240310,7 +240310,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "3 scripts running every frame (on_tick)"
@@ -240818,7 +240818,7 @@
     "override_ops": 0,
     "append_ops": 210,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)",
@@ -240979,7 +240979,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -241449,7 +241449,7 @@
     "override_ops": 5,
     "append_ops": 22,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "3 scripts running every frame (on_tick)"
     ],
@@ -241680,7 +241680,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -241949,7 +241949,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -242263,7 +242263,7 @@
     "override_ops": 0,
     "append_ops": 2,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -242410,7 +242410,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -242534,7 +242534,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -242706,7 +242706,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -242862,7 +242862,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -243041,7 +243041,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -243306,7 +243306,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "1 script running every frame (on_tick)"
@@ -243846,7 +243846,7 @@
     "override_ops": 0,
     "append_ops": 117,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)",
      "117 game-data patch edits"
@@ -244237,7 +244237,7 @@
     "override_ops": 0,
     "append_ops": 41,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ]
@@ -245265,7 +245265,7 @@
     "override_ops": 3,
     "append_ops": 224,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "227 game-data patch edits"
     ],
@@ -246069,7 +246069,7 @@
     "override_ops": 0,
     "append_ops": 315,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 on-demand UI panel",
      "315 game-data patch edits"
@@ -246388,7 +246388,7 @@
     "override_ops": 1,
     "append_ops": 11,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -246645,7 +246645,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -246789,7 +246789,7 @@
     "override_ops": 0,
     "append_ops": 2,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ],
@@ -247458,7 +247458,7 @@
     "override_ops": 0,
     "append_ops": 134,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 on-demand UI panel",
      "2 scripts running every frame (on_tick)",
@@ -247668,7 +247668,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -247857,7 +247857,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "11 always-on UI overlays"
     ]
@@ -248603,7 +248603,7 @@
     "override_ops": 0,
     "append_ops": 54,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -248785,7 +248785,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "3 scripts running every frame (on_tick)"
     ],
@@ -249122,7 +249122,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "3 always-on UI overlays",
      "1 script running every frame (on_tick)"
@@ -257580,7 +257580,7 @@
     "override_ops": 0,
     "append_ops": 924,
     "insert_ops": 4113,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)",
@@ -257746,7 +257746,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -257899,7 +257899,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)"
@@ -258029,7 +258029,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -258323,7 +258323,7 @@
     "override_ops": 4,
     "append_ops": 1,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ],
@@ -258497,7 +258497,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 on-demand UI panel",
      "2 scripts running every frame (on_tick)"
@@ -258619,7 +258619,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
@@ -258902,7 +258902,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -258992,7 +258992,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -259137,7 +259137,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "3 scripts running every frame (on_tick)"
@@ -260196,7 +260196,7 @@
     "override_ops": 0,
     "append_ops": 291,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "6 scripts running every frame (on_tick)",
@@ -260888,7 +260888,7 @@
     "override_ops": 0,
     "append_ops": 59,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)",
      "5 vanilla script hooks"
@@ -261346,7 +261346,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "4 scripts running every frame (on_tick)"
@@ -261863,7 +261863,7 @@
     "override_ops": 0,
     "append_ops": 64,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -262027,7 +262027,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays",
      "1 script running every frame (on_tick)"
@@ -265114,7 +265114,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays",
      "1 script running every frame (on_tick)"
@@ -265888,7 +265888,7 @@
     "override_ops": 0,
     "append_ops": 200,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)",
      "200 game-data patch edits"
@@ -266128,7 +266128,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "8 scripts running every frame (on_tick)"
@@ -266388,7 +266388,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 on-demand UI panel",
      "2 scripts running every frame (on_tick)"
@@ -266730,7 +266730,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -267025,7 +267025,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "3 scripts running every frame (on_tick)"
@@ -267140,7 +267140,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays"
     ]
@@ -267238,7 +267238,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay"
     ]
@@ -267447,7 +267447,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -269410,7 +269410,7 @@
     "override_ops": 0,
     "append_ops": 239,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)",
@@ -269579,7 +269579,7 @@
     "override_ops": 0,
     "append_ops": 5,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "2 scripts running every frame (on_tick)"
     ],
@@ -272078,7 +272078,7 @@
     "override_ops": 0,
     "append_ops": 60,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)"
@@ -274378,7 +274378,7 @@
     "override_ops": 0,
     "append_ops": 20,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "2 always-on UI overlays",
      "2 scripts running every frame (on_tick)"
@@ -342813,7 +342813,7 @@
     "override_ops": 6,
     "append_ops": 8386,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)",
@@ -343486,7 +343486,7 @@
     "override_ops": 0,
     "append_ops": 40,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 always-on UI overlay",
      "1 script running every frame (on_tick)"
@@ -343880,7 +343880,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Very Heavy",
+    "perf_tier": "Heavy",
     "perf_reasons": [
      "4 always-on UI overlays",
      "2 scripts running every frame (on_tick)"
@@ -344592,7 +344592,7 @@
     "override_ops": 1,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Moderate",
+    "perf_tier": "Light",
     "perf_reasons": [
      "1 script running every frame (on_tick)"
     ],
@@ -344725,7 +344725,7 @@
     "override_ops": 0,
     "append_ops": 0,
     "insert_ops": 0,
-    "perf_tier": "Heavy",
+    "perf_tier": "Moderate",
     "perf_reasons": [
      "1 always-on UI overlay",
      "2 scripts running every frame (on_tick)"
